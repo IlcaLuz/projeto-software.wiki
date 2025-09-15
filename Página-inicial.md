@@ -1,4 +1,8 @@
-# Rede Mais Social — Wiki
+Universidade Presbiteriana Mackenzie                    Prof: Ana Claudia Rossi
+Projeto de Software
+Tema: Rede Mais Social
+Aluna: Ilca Mária Pereira da Luz                             RA: 10444474
+
 
 Bem-vinda(o). Aqui documentei o projeto, o planejamento e as entregas.
 
