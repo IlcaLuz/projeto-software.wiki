@@ -1,0 +1,14 @@
+# Rede Mais Social — Wiki
+
+Bem-vinda(o). Aqui documentei o projeto, o planejamento e as entregas.
+
+📌 Páginas
+- Planejamento do Desenvolvimento
+- Protótipo (sequência de telas)
+- Listas de Classes Candidatas, casos de Uso (Descrições Textuais), alinhamento com regras de negócio, requisitos não funcionais (RNFs)
+
+
+📂 Documentos principais
+[projetodesoftware.pdf](https://github.com/user-attachments/files/22352790/projetodesoftware.pdf)
+[prototipo.pdf](https://github.com/user-attachments/files/22352793/prototipo.pdf)
+
