@@ -12,3 +12,8 @@ Aqui está o desenho do Diagrama de classes do Dominio para o Projeto da Rede Ma
 [Diagrama2](https://github.com/user-attachments/assets/2a894d49-a582-452c-97db-c744fa0fe1b7)
 [diagramacompleto](https://github.com/user-attachments/assets/8834d346-97a7-4253-9b7d-6dac654f944c)
 
+Aqui estão as páginas organizadas para cada cenário:
+
+- [Cenário 1 – Afiliação de Voluntário](Cenario-1-Voluntario)
+- [Cenário 2 – Afiliação de ONG](Cenario-2-ONG)
+- [Diagrama Consolidado](Diagrama-Consolidado)
