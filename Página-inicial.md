@@ -10,7 +10,7 @@ Bem-vinda(o). Aqui documentei o projeto, o planejamento e as entregas.
 - Planejamento do Desenvolvimento
 - Protótipo (sequência de telas)
 - Listas de Classes Candidatas, casos de Uso (Descrições Textuais), alinhamento com regras de negócio, requisitos não funcionais (RNFs)
-
+- Diagrama de Classes de Domínio - Rede Mais Social
 
 📂 Documentos principais
 [projetodesoftware.pdf](https://github.com/user-attachments/files/22352790/projetodesoftware.pdf)
